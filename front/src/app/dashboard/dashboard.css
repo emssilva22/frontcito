@@ -1,0 +1,48 @@
+.welcome-container {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 40px;
+  text-align: center;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-container h1 {
+  color: #4CAF50;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.welcome-container h2 {
+  color: #333;
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.welcome-container p {
+  font-size: 1.2em;
+  margin: 10px 0;
+  color: #555;
+}
+
+.welcome-container p strong {
+  color: #333;
+}
+
+.welcome-container button {
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.welcome-container button:hover {
+  background-color: #d32f2f;
+}

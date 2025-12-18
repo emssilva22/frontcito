@@ -1,0 +1,10 @@
+<div class="welcome-container">
+  <h1>¡Bienvenido!</h1>
+  <div *ngIf="user">
+    <h2>Hola, {{ user.nombre }}</h2>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><strong>Rol:</strong> {{ user.role }}</p>
+    <p>✅ Inicio de sesión exitoso</p>
+  </div>
+  <button (click)="logout()">Cerrar Sesión</button>
+</div>

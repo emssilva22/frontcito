@@ -1,0 +1,273 @@
+2025-12-09 00:06:41 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  override existing env vars with { override: true }[0m
+2025-12-09 00:06:42 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-09 00:06:42 [INFO]: Base de datos conectada
+2025-12-09 00:06:43 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-09 00:06:43 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-09 00:06:44 [INFO]: Conexión establecida con la base de datos
+2025-12-09 00:06:52 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-09 00:07:08 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-11 19:03:13 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild[0m
+2025-12-11 19:03:13 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-11 19:03:14 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-11 19:03:14 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-11 19:03:19 [INFO]: Base de datos conectada
+2025-12-11 19:03:20 [INFO]: Conexión establecida con la base de datos
+2025-12-11 19:03:24 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-11 19:04:07 [WARN]: 404 Not Found: /
+2025-12-11 19:04:07 [INFO]: [0mGET / [33m404[0m 12.452 ms - 48[0m
+2025-12-11 19:04:07 [WARN]: 404 Not Found: /favicon.ico
+2025-12-11 19:04:07 [INFO]: [0mGET /favicon.ico [33m404[0m 4.457 ms - 48[0m
+2025-12-11 19:04:33 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops[0m
+2025-12-11 19:04:33 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-11 19:04:33 [INFO]: Base de datos conectada
+2025-12-11 19:04:34 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-11 19:04:34 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-11 19:04:34 [INFO]: Conexión establecida con la base de datos
+2025-12-11 19:04:39 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-11 19:11:24 [WARN]: 404 Not Found: /
+2025-12-11 19:11:24 [INFO]: [0mGET / [33m404[0m 60.305 ms - 48[0m
+2025-12-11 19:12:13 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  suppress all logs with { quiet: true }[0m
+2025-12-11 19:12:13 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-11 19:12:13 [INFO]: Base de datos conectada
+2025-12-11 19:12:14 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-11 19:12:14 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-11 19:12:14 [INFO]: Conexión establecida con la base de datos
+2025-12-11 19:12:18 [WARN]: 404 Not Found: /
+2025-12-11 19:12:18 [INFO]: [0mGET / [33m404[0m 181.010 ms - 48[0m
+2025-12-11 19:12:19 [WARN]: 404 Not Found: /favicon.ico
+2025-12-11 19:12:19 [INFO]: [0mGET /favicon.ico [33m404[0m 1.624 ms - 48[0m
+2025-12-11 19:12:19 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-11 22:29:00 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  suppress all logs with { quiet: true }[0m
+2025-12-11 22:29:00 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-11 22:29:01 [INFO]: Base de datos conectada
+2025-12-11 22:29:01 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-11 22:29:01 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-11 22:29:01 [INFO]: Conexión establecida con la base de datos
+2025-12-11 22:29:06 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-11 23:35:37 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  enable debug logging with { debug: true }[0m
+2025-12-11 23:35:37 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-11 23:35:37 [INFO]: Base de datos conectada
+2025-12-11 23:35:38 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-11 23:35:38 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-11 23:35:38 [INFO]: Conexión establecida con la base de datos
+2025-12-11 23:35:43 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-11 23:49:00 [WARN]: 404 Not Found: /api/users
+2025-12-11 23:49:00 [INFO]: [0mGET /api/users [33m404[0m 42.612 ms - 48[0m
+2025-12-11 23:49:02 [WARN]: 404 Not Found: /favicon.ico
+2025-12-11 23:49:02 [INFO]: [0mGET /favicon.ico [33m404[0m 2.903 ms - 48[0m
+2025-12-12 00:12:08 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  suppress all logs with { quiet: true }[0m
+2025-12-12 00:12:08 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-12 00:12:09 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-12 00:12:09 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-12 00:12:14 [INFO]: Conexión establecida con la base de datos
+2025-12-12 00:12:14 [INFO]: Base de datos conectada
+2025-12-12 00:12:20 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-12 00:40:50 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops[0m
+2025-12-12 00:40:50 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-12 00:40:50 [INFO]: Base de datos conectada
+2025-12-12 00:40:50 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-12 00:40:50 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-12 00:40:51 [INFO]: Conexión establecida con la base de datos
+2025-12-12 00:40:56 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-12 01:02:05 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  write to custom object with { processEnv: myObject }[0m
+2025-12-12 01:02:05 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-12 01:02:05 [INFO]: Base de datos conectada
+2025-12-12 01:02:06 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-12 01:02:06 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-12 01:02:06 [INFO]: Conexión establecida con la base de datos
+2025-12-12 01:02:11 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-12 01:02:36 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  suppress all logs with { quiet: true }[0m
+2025-12-12 01:02:36 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-12 01:02:37 [INFO]: Base de datos conectada
+2025-12-12 01:02:37 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-12 01:02:37 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-12 01:02:38 [INFO]: Conexión establecida con la base de datos
+2025-12-12 01:02:43 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 12:25:05 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops[0m
+2025-12-18 12:25:05 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 12:25:06 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 12:25:06 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 12:25:06 [INFO]: Base de datos conectada
+2025-12-18 12:25:07 [INFO]: Conexión establecida con la base de datos
+2025-12-18 12:25:12 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 12:52:18 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops[0m
+2025-12-18 12:52:18 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 12:52:18 [INFO]: Base de datos conectada
+2025-12-18 12:52:19 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 12:52:19 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 12:52:19 [INFO]: Conexión establecida con la base de datos
+2025-12-18 12:52:24 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 12:53:05 [INFO]: [0mOPTIONS /auth/register [32m204[0m 2.329 ms - 0[0m
+2025-12-18 12:58:49 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops[0m
+2025-12-18 12:58:49 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 12:58:49 [INFO]: Base de datos conectada
+2025-12-18 12:58:49 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 12:58:49 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 12:58:50 [INFO]: Conexión establecida con la base de datos
+2025-12-18 12:58:55 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 13:00:17 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.438 ms - 0[0m
+2025-12-18 13:00:18 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.216 ms - 0[0m
+2025-12-18 13:00:19 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.141 ms - 0[0m
+2025-12-18 13:00:42 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.236 ms - 0[0m
+2025-12-18 13:06:31 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  write to custom object with { processEnv: myObject }[0m
+2025-12-18 13:06:31 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 13:06:32 [INFO]: Base de datos conectada
+2025-12-18 13:06:32 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 13:06:32 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 13:06:32 [INFO]: Conexión establecida con la base de datos
+2025-12-18 13:06:38 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 13:06:51 [INFO]: [0mOPTIONS /auth/login [32m204[0m 1.205 ms - 0[0m
+2025-12-18 13:06:51 [ERROR]: Error Stack: ForbiddenError: invalid csrf token
+    at csrf (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\csurf\index.js:112:19)
+    at Layer.handleRequest (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:342:13)
+    at C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:297:9
+    at processParams (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:582:12)
+    at next (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:291:5)
+    at strategy.pass (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\middleware\authenticate.js:355:9)
+    at SessionStrategy.authenticate (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\strategies\session.js:126:10)
+    at attempt (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\middleware\authenticate.js:378:16)
+    at authenticate (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\middleware\authenticate.js:379:7)
+2025-12-18 13:06:51 [INFO]: [0mPOST /auth/login [33m403[0m 12.290 ms - 58[0m
+2025-12-18 13:07:09 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.143 ms - 0[0m
+2025-12-18 13:07:09 [ERROR]: Error Stack: ForbiddenError: invalid csrf token
+    at csrf (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\csurf\index.js:112:19)
+    at Layer.handleRequest (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:342:13)
+    at C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:297:9
+    at processParams (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:582:12)
+    at next (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\router\index.js:291:5)
+    at strategy.pass (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\middleware\authenticate.js:355:9)
+    at SessionStrategy.authenticate (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\strategies\session.js:126:10)
+    at attempt (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\middleware\authenticate.js:378:16)
+    at authenticate (C:\Users\leone\OneDrive\Desktop\Nueva carpeta\SocialSoccer-main\node_modules\passport\lib\middleware\authenticate.js:379:7)
+2025-12-18 13:07:09 [INFO]: [0mPOST /auth/register [33m403[0m 9.519 ms - 58[0m
+2025-12-18 13:18:15 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-18 13:18:18 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`[0m
+2025-12-18 13:18:18 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 13:18:18 [INFO]: Base de datos conectada
+2025-12-18 13:18:18 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 13:18:18 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 13:18:19 [INFO]: Conexión establecida con la base de datos
+2025-12-18 13:18:24 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 13:19:57 [INFO]: [0mGET /api/csrf-token [32m200[0m 5.017 ms - 52[0m
+2025-12-18 13:19:57 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.173 ms - 0[0m
+2025-12-18 13:19:58 [ERROR]: (node:8856) [DEP0044] DeprecationWarning: The `util.isArray` API is deprecated. Please use `Array.isArray()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2025-12-18 13:19:59 [INFO]: [0mPOST /auth/register [32m201[0m 1115.611 ms - 164[0m
+2025-12-18 13:20:19 [INFO]: [0mGET /api/csrf-token [32m200[0m 377.500 ms - 52[0m
+2025-12-18 13:20:19 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.113 ms - 0[0m
+2025-12-18 13:20:19 [INFO]: [0mPOST /auth/register [33m409[0m 370.170 ms - 131[0m
+2025-12-18 13:20:55 [INFO]: [0mGET /api/csrf-token [32m200[0m 366.392 ms - 52[0m
+2025-12-18 13:20:55 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.081 ms - 0[0m
+2025-12-18 13:20:55 [INFO]: [0mPOST /auth/login [33m409[0m 373.909 ms - 131[0m
+2025-12-18 13:21:05 [INFO]: [0mGET /api/csrf-token [32m200[0m 367.929 ms - 52[0m
+2025-12-18 13:21:05 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.081 ms - 0[0m
+2025-12-18 13:21:05 [INFO]: [0mPOST /auth/login [33m409[0m 376.691 ms - 131[0m
+2025-12-18 13:21:16 [INFO]: [0mGET /api/csrf-token [32m200[0m 371.786 ms - 52[0m
+2025-12-18 13:21:16 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.094 ms - 0[0m
+2025-12-18 13:21:16 [INFO]: [0mPOST /auth/register [33m409[0m 379.594 ms - 131[0m
+2025-12-18 13:21:25 [WARN]: 404 Not Found: /auth/register
+2025-12-18 13:21:25 [INFO]: [0mGET /auth/register [33m404[0m 367.362 ms - 48[0m
+2025-12-18 13:21:25 [INFO]: [0mGET /favicon.ico [32m204[0m 358.828 ms - -[0m
+2025-12-18 13:21:30 [INFO]: [0mGET /api/csrf-token [32m200[0m 370.880 ms - 52[0m
+2025-12-18 13:21:30 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.094 ms - 0[0m
+2025-12-18 13:21:31 [INFO]: [0mPOST /auth/register [33m409[0m 378.669 ms - 131[0m
+2025-12-18 13:21:32 [INFO]: [0mGET /api/csrf-token [32m200[0m 368.661 ms - 52[0m
+2025-12-18 13:21:32 [INFO]: [0mPOST /auth/register [33m409[0m 376.628 ms - 131[0m
+2025-12-18 13:23:10 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops[0m
+2025-12-18 13:23:10 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 13:23:10 [INFO]: Base de datos conectada
+2025-12-18 13:23:11 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 13:23:11 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 13:23:11 [INFO]: Conexión establecida con la base de datos
+2025-12-18 13:23:17 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 13:23:37 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-18 13:24:49 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-18 13:24:58 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 📡 add observability to secrets: https://dotenvx.com/ops[0m
+2025-12-18 13:24:58 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 13:24:58 [INFO]: Base de datos conectada
+2025-12-18 13:24:58 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 13:24:58 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 13:24:59 [INFO]: Conexión establecida con la base de datos
+2025-12-18 13:25:04 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 13:25:57 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.937 ms - 0[0m
+2025-12-18 13:25:57 [INFO]: Usuario autenticado: quishpecukarol2003@gmail.com
+2025-12-18 13:25:57 [INFO]: [0mPOST /auth/logout [32m200[0m 776.419 ms - 79[0m
+2025-12-18 13:25:57 [INFO]: [0mGET /api/csrf-token [32m200[0m 2.868 ms - 52[0m
+2025-12-18 13:25:58 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.143 ms - 0[0m
+2025-12-18 13:25:58 [ERROR]: (node:26456) [DEP0044] DeprecationWarning: The `util.isArray` API is deprecated. Please use `Array.isArray()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2025-12-18 13:25:58 [INFO]: [0mPOST /auth/register [33m400[0m 137.112 ms - 59[0m
+2025-12-18 13:26:23 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.083 ms - 0[0m
+2025-12-18 13:26:23 [INFO]: Usuario no autenticado, acceso denegado
+2025-12-18 13:26:23 [INFO]: [0mPOST /auth/logout [33m401[0m 143.823 ms - 88[0m
+2025-12-18 13:26:23 [INFO]: [0mGET /api/csrf-token [32m200[0m 125.664 ms - 52[0m
+2025-12-18 13:26:23 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.124 ms - 0[0m
+2025-12-18 13:26:25 [INFO]: [0mPOST /auth/register [32m201[0m 1252.595 ms - 150[0m
+2025-12-18 13:26:39 [INFO]: [0mGET /api/csrf-token [32m200[0m 372.728 ms - 52[0m
+2025-12-18 13:26:39 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.113 ms - 0[0m
+2025-12-18 13:26:39 [INFO]: [0mPOST /auth/login [33m409[0m 382.029 ms - 117[0m
+2025-12-18 13:28:59 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.076 ms - 0[0m
+2025-12-18 13:28:59 [INFO]: Usuario autenticado: hola@gmail.com
+2025-12-18 13:29:00 [INFO]: [0mPOST /auth/logout [32m200[0m 760.649 ms - 79[0m
+2025-12-18 13:29:00 [INFO]: [0mGET /api/csrf-token [32m200[0m 0.694 ms - 52[0m
+2025-12-18 13:29:00 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.081 ms - 0[0m
+2025-12-18 13:29:01 [INFO]: [0mPOST /auth/register [32m201[0m 1022.506 ms - 157[0m
+2025-12-18 13:29:11 [INFO]: [0mGET /api/csrf-token [32m200[0m 374.034 ms - 52[0m
+2025-12-18 13:29:11 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.077 ms - 0[0m
+2025-12-18 13:29:12 [INFO]: [0mPOST /auth/login [33m409[0m 380.002 ms - 124[0m
+2025-12-18 13:33:47 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.103 ms - 0[0m
+2025-12-18 13:33:48 [INFO]: Usuario autenticado: silva@gmail.com
+2025-12-18 13:33:48 [INFO]: [0mPOST /auth/logout [32m200[0m 745.955 ms - 85[0m
+2025-12-18 13:33:48 [INFO]: [0mGET /api/csrf-token [32m200[0m 0.457 ms - 52[0m
+2025-12-18 13:33:48 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.122 ms - 0[0m
+2025-12-18 13:33:50 [INFO]: [0mPOST /auth/register [32m201[0m 1007.651 ms - 151[0m
+2025-12-18 13:34:01 [INFO]: [0mGET /api/csrf-token [32m200[0m 375.587 ms - 52[0m
+2025-12-18 13:34:01 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.083 ms - 0[0m
+2025-12-18 13:34:02 [INFO]: [0mPOST /auth/login [33m409[0m 380.679 ms - 118[0m
+2025-12-18 13:34:19 [INFO]: [0mGET /api/csrf-token [32m200[0m 372.312 ms - 52[0m
+2025-12-18 13:34:19 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.074 ms - 0[0m
+2025-12-18 13:34:19 [INFO]: [0mPOST /auth/login [33m409[0m 379.094 ms - 118[0m
+2025-12-18 13:34:20 [INFO]: [0mGET /api/csrf-token [32m200[0m 365.519 ms - 52[0m
+2025-12-18 13:34:21 [INFO]: [0mPOST /auth/login [33m409[0m 371.224 ms - 118[0m
+2025-12-18 14:11:09 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops[0m
+2025-12-18 14:11:10 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 14:11:10 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 14:11:10 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 14:11:15 [INFO]: Base de datos conectada
+2025-12-18 14:11:15 [INFO]: Conexión establecida con la base de datos
+2025-12-18 14:11:20 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 14:15:25 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-18 14:21:52 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  write to custom object with { processEnv: myObject }[0m
+2025-12-18 14:21:52 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-18 14:21:52 [INFO]: Base de datos conectada
+2025-12-18 14:21:53 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-18 14:21:53 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-18 14:21:53 [INFO]: Conexión establecida con la base de datos
+2025-12-18 14:21:58 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-18 14:24:19 [INFO]: [0mGET /api/csrf-token [32m200[0m 21.355 ms - 52[0m
+2025-12-18 14:24:20 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.862 ms - 0[0m
+2025-12-18 14:24:20 [INFO]: 🔍 Intentando login para: ola@gmail.com
+2025-12-18 14:24:20 [INFO]: ✅ Usuario autenticado: [object Object]
+2025-12-18 14:24:20 [INFO]: [0mPOST /auth/login [32m200[0m 418.940 ms - 118[0m
+2025-12-18 14:24:45 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.244 ms - 0[0m
+2025-12-18 14:24:45 [INFO]: Usuario autenticado: ola@gmail.com
+2025-12-18 14:24:46 [INFO]: [0mPOST /auth/logout [32m200[0m 774.156 ms - 78[0m
+2025-12-18 14:25:09 [INFO]: [0mGET /api/csrf-token [32m200[0m 1.396 ms - 52[0m
+2025-12-18 14:25:09 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.125 ms - 0[0m
+2025-12-18 14:25:09 [ERROR]: (node:10088) [DEP0044] DeprecationWarning: The `util.isArray` API is deprecated. Please use `Array.isArray()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2025-12-18 14:25:10 [INFO]: [0mPOST /auth/register [32m201[0m 1130.046 ms - 153[0m
+2025-12-18 14:25:10 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.189 ms - 0[0m
+2025-12-18 14:25:10 [INFO]: Usuario autenticado: erickss@gmail.com
+2025-12-18 14:25:11 [INFO]: [0mPOST /auth/logout [32m200[0m 753.323 ms - 79[0m
+2025-12-18 14:25:30 [INFO]: [0mGET /api/csrf-token [32m200[0m 1.256 ms - 52[0m
+2025-12-18 14:25:30 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.203 ms - 0[0m
+2025-12-18 14:25:30 [INFO]: 🔍 Intentando login para: erickss@gmail.com
+2025-12-18 14:25:30 [INFO]: ✅ Usuario autenticado: [object Object]
+2025-12-18 14:25:30 [INFO]: [0mPOST /auth/login [32m200[0m 381.778 ms - 124[0m
+2025-12-18 14:25:50 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.138 ms - 0[0m
+2025-12-18 14:25:50 [INFO]: Usuario autenticado: erickss@gmail.com
+2025-12-18 14:25:50 [INFO]: [0mPOST /auth/logout [32m200[0m 751.773 ms - 79[0m
+2025-12-18 14:27:09 [INFO]: ⚠️  Mongoose desconectado de MongoDB

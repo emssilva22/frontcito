@@ -1,0 +1,22 @@
+<div class="register-container">
+  <h2>Registro</h2>
+  <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" formControlName="nombre" required>
+    </div>
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" formControlName="email" required>
+    </div>
+    <div class="form-group">
+      <label for="contraseña">Contraseña:</label>
+      <input type="password" id="contraseña" formControlName="contraseña" required>
+    </div>
+    <button type="submit" [disabled]="registerForm.invalid">Registrarse</button>
+  </form>
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+  <div *ngIf="successMessage" class="success">{{ successMessage }}</div>
+  <div *ngIf="!errorMessage && !successMessage && registerForm.valid" class="success">Listo para registrarse</div>
+  <p>¿Ya tienes cuenta? <a routerLink="/login">Inicia Sesión</a></p>
+</div>
