@@ -271,3 +271,35 @@
 2025-12-18 14:25:50 [INFO]: Usuario autenticado: erickss@gmail.com
 2025-12-18 14:25:50 [INFO]: [0mPOST /auth/logout [32m200[0m 751.773 ms - 79[0m
 2025-12-18 14:27:09 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-21 20:36:42 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops[0m
+2025-12-21 20:36:42 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-21 20:36:43 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-21 20:36:43 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-21 20:36:47 [INFO]: Base de datos conectada
+2025-12-21 20:36:48 [INFO]: Conexión establecida con la base de datos
+2025-12-21 20:36:52 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-21 20:38:19 [INFO]: [0mGET /api/csrf-token [32m200[0m 11.642 ms - 52[0m
+2025-12-21 20:38:19 [INFO]: [0mOPTIONS /auth/register [32m204[0m 0.395 ms - 0[0m
+2025-12-21 20:38:20 [ERROR]: (node:17384) [DEP0044] DeprecationWarning: The `util.isArray` API is deprecated. Please use `Array.isArray()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2025-12-21 20:38:20 [INFO]: [0mPOST /auth/register [32m201[0m 1021.770 ms - 150[0m
+2025-12-21 20:38:20 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.256 ms - 0[0m
+2025-12-21 20:38:21 [INFO]: Usuario autenticado: hi@gmail.com
+2025-12-21 20:38:21 [INFO]: [0mPOST /auth/logout [32m200[0m 678.808 ms - 81[0m
+2025-12-21 20:38:41 [INFO]: [0mGET /api/csrf-token [32m200[0m 1.410 ms - 52[0m
+2025-12-21 20:38:41 [INFO]: [0mOPTIONS /auth/login [32m204[0m 0.179 ms - 0[0m
+2025-12-21 20:38:41 [INFO]: 🔍 Intentando login para: hi@gmail.com
+2025-12-21 20:38:42 [INFO]: ✅ Usuario autenticado: [object Object]
+2025-12-21 20:38:42 [INFO]: [0mPOST /auth/login [32m200[0m 342.012 ms - 123[0m
+2025-12-21 20:38:55 [INFO]: [0mOPTIONS /auth/logout [32m204[0m 0.204 ms - 0[0m
+2025-12-21 20:38:55 [INFO]: Usuario autenticado: hi@gmail.com
+2025-12-21 20:38:56 [INFO]: [0mPOST /auth/logout [32m200[0m 655.774 ms - 81[0m
+2025-12-21 20:51:05 [INFO]: ⚠️  Mongoose desconectado de MongoDB
+2025-12-21 21:54:25 [INFO]: [dotenv@17.2.3] injecting env (0) from .env [2m-- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }[0m
+2025-12-21 21:54:25 [INFO]: El servidor está escuchando en el puerto 2000
+2025-12-21 21:54:26 [INFO]: Base de datos conectada
+2025-12-21 21:54:26 [INFO]: ✅ Mongoose conectado a MongoDB en: 31.97.42.126
+2025-12-21 21:54:26 [INFO]: 🚀 MongoDB conectado correctamente
+2025-12-21 21:54:26 [INFO]: Conexión establecida con la base de datos
+2025-12-21 21:54:32 [INFO]: Base de Datos sincronizadas (modo seguro)
+2025-12-21 22:17:56 [INFO]: ⚠️  Mongoose desconectado de MongoDB

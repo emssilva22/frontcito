@@ -1,17 +1,81 @@
-<div class="login-container">
-  <h2>Iniciar Sesión</h2>
-  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
-    <div class="form-group">
-      <label for="email">Email:</label>
-      <input type="email" id="email" formControlName="email" required>
+<div class="auth-split">
+  <div class="hero">
+    <div class="hero-pattern"></div>
+    <div class="hero-images">
+      <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&q=80" alt="Soccer" class="hero-img hero-img-1">
+      <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800&q=80" alt="Soccer ball" class="hero-img hero-img-2">
+      <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80" alt="Soccer team" class="hero-img hero-img-3">
     </div>
-    <div class="form-group">
-      <label for="password">Contraseña:</label>
-      <input type="password" id="password" formControlName="password" required>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="logo-container">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 2C12 2 9.5 6 9.5 12C9.5 18 12 22 12 22" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 2C12 2 14.5 6 14.5 12C14.5 18 12 22 12 22" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M2 12C2 12 6 9.5 12 9.5C18 9.5 22 12 22 12" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M2 12C2 12 6 14.5 12 14.5C18 14.5 22 12 22 12" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+      <h1>Social Soccer</h1>
+      <p>Domina el juego, conecta con tu equipo</p>
     </div>
-    <button type="submit" [disabled]="loginForm.invalid">Iniciar Sesión</button>
-  </form>
-  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
-  <div *ngIf="!errorMessage && loginForm.valid" class="success">Listo para iniciar sesión</div>
-  <p>¿No tienes cuenta? <a routerLink="/register">Regístrate</a></p>
+  </div>
+
+  <div class="form-panel">
+    <div class="card">
+      <h2>Bienvenido de nuevo</h2>
+      <p class="subtitle">Ingresa tus credenciales para entrar a la cancha</p>
+      
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <input 
+              type="email" 
+              id="email" 
+              formControlName="email" 
+              required 
+              placeholder="tu@correo.com"
+            >
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Contraseña</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+              <path d="M7 11V7C7 4.79086 8.79086 3 11 3H13C15.2091 3 17 4.79086 17 7V11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input 
+              type="password" 
+              id="password" 
+              formControlName="password" 
+              required 
+              placeholder="••••••••"
+            >
+          </div>
+        </div>
+        
+        <div class="actions">
+          <button class="btn-submit" type="submit" [disabled]="loginForm.invalid">
+            Iniciar sesión
+          </button>
+        </div>
+      </form>
+
+      <div *ngIf="errorMessage" class="message error">{{ errorMessage }}</div>
+      <div *ngIf="!errorMessage && loginForm.valid" class="message success">✓ Listo para iniciar sesión</div>
+      
+      <p class="footer-text">
+        ¿Aún no tienes equipo? <a routerLink="/register">Regístrate aquí</a>
+      </p>
+    </div>
+  </div>
 </div>

@@ -1,0 +1,110 @@
+:root{
+	--bg-1: #f6fbf9; /* very light pastel */
+	--bg-2: #ffffff;
+	--card-bg: #ffffff;
+	--muted: #7a8b88;
+	--primary: #8bd3c7; /* pastel teal */
+	--accent: #ffd6e0; /* pastel pink */
+	--text: #153a36;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	color:var(--text);
+	background: linear-gradient(180deg,var(--bg-1) 0%, var(--bg-2) 100%);
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+}
+
+.site-header{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:14px 20px;
+	background:linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+	backdrop-filter: blur(4px);
+	border-bottom:1px solid rgba(255,255,255,0.03);
+}
+.site-header .brand{
+	color:var(--text);
+	font-weight:700;
+	font-size:1.1rem;
+	letter-spacing:0.6px;
+}
+.site-header nav a{
+	color: #fff;
+	text-decoration:none;
+	margin-left:16px;
+	opacity:0.9;
+}
+.site-header nav a:hover{opacity:1}
+
+.app-main{padding:32px;min-height:calc(100vh - 64px)}
+
+.container{
+	max-width:1100px;
+	margin:0 auto;
+}
+
+.card{
+	background:var(--card-bg);
+	border-radius:12px;
+	padding:20px;
+	box-shadow:0 8px 20px rgba(3,10,8,0.45);
+}
+
+/* Split auth layout (hero + form) */
+.auth-split{
+	display:flex;
+	gap:0;
+	border-radius:12px;
+	overflow:hidden;
+	min-height:560px;
+}
+.auth-split .hero{
+	flex:1 1 50%;
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	min-width:320px;
+}
+.auth-split .hero::after{
+	content:"";
+	position:absolute;inset:0;
+	background:linear-gradient(180deg, rgba(11,58,26,0.22), rgba(255,255,255,0.02));
+}
+.auth-split .hero .hero-content{
+	position:absolute;left:28px;bottom:28px;color:var(--bg-2);z-index:2;
+}
+.auth-split .hero .hero-content h1{font-size:2.4rem;margin:0 0 6px;color:var(--bg-2);text-shadow:0 6px 18px rgba(0,0,0,0.45)}
+.auth-split .hero .hero-content p{margin:0;color:rgba(255,255,255,0.9)}
+
+.auth-split .form-panel{flex:0 0 48%;display:flex;align-items:center;justify-content:center;padding:48px;background:var(--bg-2)}
+.auth-split .form-panel .card{width:100%;max-width:420px;box-shadow:0 10px 30px rgba(18,38,34,0.06)}
+
+/* Soft focus for inputs */
+input:focus,textarea:focus,select:focus{box-shadow:0 6px 18px rgba(139,211,199,0.16)}
+
+/* Font import */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+body{font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+
+.center-vertical{display:flex;align-items:center;justify-content:center}
+
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;border:none;cursor:pointer;font-weight:600}
+.btn-primary{background:var(--primary);color:#0b1b17}
+.btn-accent{background:var(--accent);color:white}
+
+/* Form elements */
+input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6}
+input:focus{outline:2px solid rgba(255,204,0,0.25);border-color:var(--primary)}
+
+/* Responsive tweaks */
+@media (max-width:720px){
+	.site-header{padding:10px}
+	.app-main{padding:18px}
+}
+
